@@ -1,12 +1,12 @@
 # GolfCut — golf highlight video maker for Windows
 
-GolfCut is a Windows app that finds the shots, greens and group moments in golf round footage (GoPro, DJI and other action cams on a tripod) and makes a highlight mp4 with one button. It runs on your PC: nothing is uploaded, and there is no file-size or length limit. A free edition is available; Pro is a one-time purchase.
+GolfCut is a Windows app that finds the shots, greens and group moments in golf round footage (GoPro, DJI and other action cams on a tripod) and makes a highlight mp4 with one button. It runs on your PC: nothing is uploaded, and there is no file-size or length limit. A free edition is available; Pro is $59 once, or $6.99 a month.
 
 GolfCut은 액션캠으로 찍은 골프 라운드 영상에서 샷·그린·일행 장면을 자동으로 찾아 버튼 하나로 하이라이트 mp4를 만드는 Windows 앱입니다. 영상은 PC 밖으로 나가지 않습니다.
 
 - Website / 소개·다운로드: [English](https://golfcut.net/en/?src=github) · [한국어](https://golfcut.net/?src=github) · [日本語](https://golfcut.net/ja/?src=github)
 - Installer / 설치 파일: [Releases](https://github.com/bshzone/golfcut-releases/releases) → `GolfCut-<version>-setup.exe` (Windows 10/11 64-bit)
-- Pro (one-time purchase / 한 번 결제): https://golfcut.lemonsqueezy.com/checkout/buy/d934bbd5-3939-4b8e-b18f-bb42c7a7ab4a
+- Pro ($59 once or $6.99 a month / 한 번 결제 $59 또는 월 $6.99): [English](https://golfcut.net/en/?src=github#pricing) · [한국어](https://golfcut.net/?src=github#pricing) · [日本語](https://golfcut.net/ja/?src=github#pricing)
 - Support / 문의: support@golfcut.net
 
 ## Guides
